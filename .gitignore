@@ -2,3 +2,4 @@ logs/*.jsonl
 logs/*.log
 __pycache__/
 response/*.txt
+response/*.txt
